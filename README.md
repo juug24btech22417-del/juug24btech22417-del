@@ -23,7 +23,7 @@ I build at the intersection of artificial intelligence, automation, and design â
 | :--- | :--- |
 | [**JARVIS**](https://github.com/juug24btech22417-del/Jarvis) | A personal AI assistant with desktop automation, computer vision, and intelligent agents. |
 | [**PodPal**](https://github.com/juug24btech22417-del/PodPal) | Bringing Apple AirPods functionality to Android, challenging ecosystem limitations. |
-| [**Casa Lumiere**](https://github.com/juug24btech22417-del/Casa-Lumiere) | A premium real estate platform built for my family's business, Bijapur Properties. |
+| [**Casa Lumiere**](https://github.com/juug24btech22417-del/Casa-Lumiere) | A premium real estate platform built for my family's business, MSTR Properties. |
 | [**ProsperVista**](https://github.com/juug24btech22417-del/ProsperVista) | An advanced ML-powered stock price prediction platform supporting Indian and US markets. |
 
 ### Tech Stack
